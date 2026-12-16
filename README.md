@@ -1,5 +1,7 @@
 # Unauthenticated Remote SQL Injection in Restaurant App
 
+![SQLi_CVE_Report screenshot](docs/screenshot.png)
+
 ## Overview
 This repository contains the technical analysis and Proof of Concept (PoC) for a critical vulnerability discovered in the **Restaurant Management System** (`BryanTheLai/RestaurantProject`). The vulnerability allows an unauthenticated remote attacker to execute arbitrary SQL commands against the backend database, leading to complete data loss or unauthorized information disclosure.
 
